@@ -24,9 +24,9 @@ As the project tries do adapt to a multitude of interfaces, the basic structure 
 At the current state, the following addons are planned or considered as mandatory:
 1. Web User Interface with IP connectivity to allow for playing sounds
 1. Hardware Button Interface to play sounds on button press: 
-  1. for Raspberry PI GPIO Buttons/Buttonpads
-  1. for USB Buttons
-  1. for Generic Keyboards
+    1. for Raspberry PI GPIO Buttons/Buttonpads
+    1. for USB Buttons
+    1. for Generic Keyboards
 1. Graphical User Interface with the same functionality as the web gui
 1. MQTT Interface to send status messages after each played sound
 1. MQTT Interface to play sounds by Sound Index, Sound Name or channel post (select sound by posting the message in the correct subtopic)
